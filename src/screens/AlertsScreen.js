@@ -1,5 +1,5 @@
-import React, { useContext } from 'react';
-import { View, Text, StyleSheet, FlatList } from 'react-native';
+import { useContext } from 'react';
+import { FlatList, StyleSheet, Text, View } from 'react-native';
 import { ProductContext } from '../context/ProductContext';
 
 export default function AlertsScreen() {
