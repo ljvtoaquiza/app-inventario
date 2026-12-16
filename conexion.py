@@ -6,6 +6,7 @@ KEY = 'sb_publishable_6kKk_OaNp3CQiIzhBVeTNQ_upvfV1sd'
 supabase: Client = create_client(URL, KEY)
 
 # 1. LEER todos los productos
+
 def obtener_productos():
     respuesta = supabase.table("productos").select("*").execute()
     return respuesta.data
